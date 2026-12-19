@@ -231,6 +231,47 @@ footer h3 {
 }
 
 }
+    
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.skill-card {
+    background: #111c30;
+    border: 1px solid #00bfff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px #00bfff55;
+}
+
+.skill-card h3 {
+    color: #00bfff;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #ccc;
+}
+
+.skill-card span {
+    display: inline-block;
+    margin-top: 15px;
+    color: #00bfff;
+    font-size: 13px;
+    border: 1px solid #00bfff;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
 </style>
 </head>
 
